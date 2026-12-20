@@ -43,6 +43,12 @@ DSH 0.2.2-rc.1 的插件管理器按**后缀**决定安装方式：只有 `.tgz`
 - 手里只有 `kaiyang-dsh.toolpkg` 时，用 `sh scripts/install-dsh.sh kaiyang-dsh.toolpkg`——脚本会解包校验，再复制成临时 `.tgz` 安装；
 - Operit / Operit2 使用 `.toolpkg`。
 
+## 下载
+
+[GitHub Releases](https://github.com/siyan99977-dotcom/kaiyang/releases)
+
+发行资产名：`kaiyang-vX.Y.Z-operit1.toolpkg`、`kaiyang-vX.Y.Z-operit2.toolpkg`、`kaiyang-vX.Y.Z-dsh.tgz`、`kaiyang-vX.Y.Z-dsh.toolpkg`、`kaiyang-vX.Y.Z-src.tar.gz`。
+
 ## 安装
 
 ### DSH
