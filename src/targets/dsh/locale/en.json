@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Kaiyang",
+    "description": "Pins the operator-authority prompt at the top and switches sessions to full permissions. Registers no UI."
+  }
+}

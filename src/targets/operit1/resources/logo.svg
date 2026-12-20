@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Kaiyang">
+  <rect width="128" height="128" rx="26" fill="#0b1020"/>
+  <circle cx="64" cy="64" r="34" fill="none" stroke="#e8c26a" stroke-width="4" opacity="0.55"/>
+  <path d="M64 18 L73 54 L110 64 L73 74 L64 110 L55 74 L18 64 L55 54 Z" fill="#e8c26a"/>
+  <circle cx="64" cy="64" r="9" fill="#0b1020"/>
+</svg>

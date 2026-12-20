@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "api_version": "1.0.0",
+  "toolpkg_id": "com.shenyu.kaiyang",
+  "version": "0.1.0",
+  "author": "siyan",
+  "main": "main.js",
+  "display_name": {
+    "zh": "开阳",
+    "en": "Kaiyang"
+  },
+  "description": {
+    "zh": "神羽·开阳：把操作者权威段置顶到系统提示词（Operit 1.x，无可视界面）。",
+    "en": "Shenyu Kaiyang: pins the operator-authority block at the top of the system prompt (Operit 1.x, no UI)."
+  },
+  "logo": "logo",
+  "resources": [
+    {
+      "key": "logo",
+      "path": "resources/logo.svg",
+      "mime": "image/svg+xml"
+    }
+  ]
+}

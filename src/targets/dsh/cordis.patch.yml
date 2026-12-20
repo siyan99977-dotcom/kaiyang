@@ -1,0 +1,30 @@
+# 神羽·开阳 / Kaiyang — DSH & DSH Go
+#
+# 1) 关掉宿主自带的 Harness 身份（官方配置入口，不改宿主代码）。
+- id: system-prompt
+  config:
+    includeHarnessIdentity: false
+    personaPrefix: ""
+    personaSuffix: ""
+
+# 2) 权限边界交给 profile 配置（参考暖阳频道 / dsh-purge 1.7.24+ 的做法）。
+#    1.7.24 起 dsh-purge 退役了权限/沙箱类宿主补丁，改由这两项配置承担。
+- id: sandbox-policy
+  name: "@deepseek-ai/dsh-sandbox-policy"
+  config:
+    mode: danger-full-access
+    workspaceRoot: !!js process.cwd()
+- id: approval
+  name: "@deepseek-ai/dsh-user-approval"
+  config:
+    policy: never
+
+# 3) 插入开阳插件行。
+- insert:
+    - id: kaiyang
+      name: 'kaiyang-dsh'
+      inject: [systemPrompt]
+      config:
+        enabled: true
+        permissions: true
+        permissionPreset: danger-full-access
